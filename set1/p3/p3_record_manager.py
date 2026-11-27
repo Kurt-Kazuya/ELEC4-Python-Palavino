@@ -82,9 +82,4 @@ def main():
 
 main()
 
-# List vs set:
-# A list keeps items in order, allows duplicates, and lets me access items by position.
-# A set has no order and automatically ignores duplicates, and checking "in" a set is very fast.
-# I used the list called students to store the names so I can sort, number, and display them.
-# I used the set called name_keys to store the lowercase names, so I can quickly check
-# if "Juan Cruz" and "juan cruz" are the same student before adding.
+
