@@ -1,0 +1,2 @@
+sample file for P4.
+The program has been opened and read this file successfully.
