@@ -90,10 +90,3 @@ def main():
 
 
 main()
-
-# Local vs global variable:
-# A global variable is created outside of any function and can be read anywhere in the file.
-# In my program, PASSING_GRADE is global, so get_status() can use it without receiving it as a parameter.
-# A local variable is created inside a function and only exists while that function runs.
-# For example, average inside show_results() and grades inside get_grades() are local,
-# so other functions cannot see them unless they are passed as arguments or returned.
