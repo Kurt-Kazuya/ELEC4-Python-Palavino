@@ -1,0 +1,5 @@
+2023-0001,Juan Dela Cruz,BSIT 4-A,88.5
+2023-0002,Maria Santos,BSIT 4-A,91.25
+2023-0003,Pedro Reyes,BSIT 4-B,84.0
+2023-0004,Ana Garcia,BSIT 4-B,89.75
+2023-0005,Jose Mendoza,BSIT 4-C,86.0
